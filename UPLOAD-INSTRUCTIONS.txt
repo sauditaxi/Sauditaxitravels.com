@@ -1,0 +1,17 @@
+SAUDI TAXI TRAVELS — GITHUB PAGES ROOT PACKAGE
+
+IMPORTANT: Upload the CONTENTS of this ZIP to the ROOT of your GitHub repository (the same level where index.html is), not the ZIP's parent folder and not inside another saudi-taxi-travels-site folder.
+
+Your repository root must look like this:
+  index.html
+  images/asset-01.webp ... images/asset-46.webp
+  ar/index.html
+  ar/privacy-policy.html
+  ar/terms.html
+  privacy-policy.html
+  terms.html
+  robots.txt
+  sitemap.xml
+
+Do not upload only index.html. The complete images/ folder must be uploaded too.
+After committing, open your GitHub Pages URL and hard-refresh (Ctrl+F5).
